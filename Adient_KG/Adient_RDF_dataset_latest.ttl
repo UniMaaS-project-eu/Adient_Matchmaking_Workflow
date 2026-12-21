@@ -1,0 +1,1012 @@
+@prefix sc: <http://unimaas-project.eu/MSCOntology#> .
+@prefix scadient: <http://unimaas-project.eu/MSCOntology/data/adient/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+scadient:route_11_33 a sc:LogisticRoute ;
+    sc:approxTransportCostFullTruck 2185 ;
+    sc:avgDailyDemand 25.0 ;
+    sc:boxKmPerDay 65550.0 ;
+    sc:demandPeriodEnd "2026-09"^^xsd:gYearMonth ;
+    sc:demandPeriodStart "2025-10"^^xsd:gYearMonth ;
+    sc:emptyTruckCap 363 ;
+    sc:freightCapacity 1 ;
+    sc:freightMode "FTL" ;
+    sc:fullContainerValue 500 ;
+    sc:fullRatio 0.095472 ;
+    sc:fullTruckCap 99 ;
+    sc:hasEndingPoint scadient:site_33 ;
+    sc:hasStartingPoint scadient:site_11 ;
+    sc:leadTimeDays 5.0 ;
+    sc:leadTimeDaysExact 4.37 ;
+    sc:loadState "full" ;
+    sc:maxDailyDemand 31.0 ;
+    sc:qDaysBetweenEmptyReturnsFTLs 12.1 ;
+    sc:qDaysBetweenReceivingsForFTLs 3.3 ;
+    sc:routeId "11_33" ;
+    sc:transportDistance 2185 .
+
+scadient:route_11_50 a sc:LogisticRoute ;
+    sc:approxTransportCostFullTruck 165 ;
+    sc:avgDailyDemand 3.5 ;
+    sc:boxKmPerDay 0.0 ;
+    sc:demandPeriodEnd "2026-09"^^xsd:gYearMonth ;
+    sc:demandPeriodStart "2025-10"^^xsd:gYearMonth ;
+    sc:emptyTruckCap 363 ;
+    sc:freightCapacity 1 ;
+    sc:freightMode "FTL" ;
+    sc:fullContainerValue 500 ;
+    sc:fullRatio 0.0 ;
+    sc:fullTruckCap 99 ;
+    sc:hasEndingPoint scadient:site_50 ;
+    sc:hasStartingPoint scadient:site_11 ;
+    sc:leadTimeDays 0.5 ;
+    sc:leadTimeDaysExact 0.33 ;
+    sc:loadState "full" ;
+    sc:maxDailyDemand 8.0 ;
+    sc:qDaysBetweenEmptyReturnsFTLs 0.0 ;
+    sc:qDaysBetweenReceivingsForFTLs 0.0 ;
+    sc:routeId "11_50" ;
+    sc:transportDistance 165 .
+
+scadient:route_12_37 a sc:LogisticRoute ;
+    sc:approxTransportCostFullTruck 889 ;
+    sc:avgDailyDemand 2.917 ;
+    sc:boxKmPerDay 0.0 ;
+    sc:demandPeriodEnd "2026-09"^^xsd:gYearMonth ;
+    sc:demandPeriodStart "2025-10"^^xsd:gYearMonth ;
+    sc:emptyTruckCap 363 ;
+    sc:freightCapacity 1 ;
+    sc:freightMode "FTL" ;
+    sc:fullContainerValue 500 ;
+    sc:fullRatio 0.0 ;
+    sc:fullTruckCap 99 ;
+    sc:hasEndingPoint scadient:site_37 ;
+    sc:hasStartingPoint scadient:site_12 ;
+    sc:leadTimeDays 2.0 ;
+    sc:leadTimeDaysExact 1.778 ;
+    sc:loadState "full" ;
+    sc:maxDailyDemand 5.0 ;
+    sc:qDaysBetweenEmptyReturnsFTLs 0.0 ;
+    sc:qDaysBetweenReceivingsForFTLs 0.0 ;
+    sc:routeId "12_37" ;
+    sc:transportDistance 889 .
+
+scadient:route_16_11 a sc:LogisticRoute ;
+    sc:approxTransportCostFullTruck 342 ;
+    sc:avgDailyDemand 2.0 ;
+    sc:boxKmPerDay 684.0 ;
+    sc:demandPeriodEnd "2026-09"^^xsd:gYearMonth ;
+    sc:demandPeriodStart "2025-10"^^xsd:gYearMonth ;
+    sc:emptyTruckCap 363 ;
+    sc:freightCapacity 1 ;
+    sc:freightMode "FTL" ;
+    sc:fullContainerValue 500 ;
+    sc:fullRatio 0.000996 ;
+    sc:fullTruckCap 99 ;
+    sc:hasEndingPoint scadient:site_11 ;
+    sc:hasStartingPoint scadient:site_16 ;
+    sc:leadTimeDays 1.0 ;
+    sc:leadTimeDaysExact 0.684 ;
+    sc:loadState "full" ;
+    sc:maxDailyDemand 2.0 ;
+    sc:qDaysBetweenEmptyReturnsFTLs 181.5 ;
+    sc:qDaysBetweenReceivingsForFTLs 49.5 ;
+    sc:routeId "16_11" ;
+    sc:transportDistance 342 .
+
+scadient:route_16_50 a sc:LogisticRoute ;
+    sc:approxTransportCostFullTruck 1013 ;
+    sc:avgDailyDemand 2.417 ;
+    sc:boxKmPerDay 0.0 ;
+    sc:demandPeriodEnd "2026-09"^^xsd:gYearMonth ;
+    sc:demandPeriodStart "2025-10"^^xsd:gYearMonth ;
+    sc:emptyTruckCap 363 ;
+    sc:freightCapacity 1 ;
+    sc:freightMode "FTL" ;
+    sc:fullContainerValue 500 ;
+    sc:fullRatio 0.0 ;
+    sc:fullTruckCap 99 ;
+    sc:hasEndingPoint scadient:site_50 ;
+    sc:hasStartingPoint scadient:site_16 ;
+    sc:leadTimeDays 2.0 ;
+    sc:leadTimeDaysExact 2.026 ;
+    sc:loadState "full" ;
+    sc:maxDailyDemand 6.0 ;
+    sc:qDaysBetweenEmptyReturnsFTLs 0.0 ;
+    sc:qDaysBetweenReceivingsForFTLs 0.0 ;
+    sc:routeId "16_50" ;
+    sc:transportDistance 1013 .
+
+scadient:route_220_14 a sc:LogisticRoute ;
+    sc:approxTransportCostFullTruck 2590 ;
+    sc:avgDailyDemand 41.988 ;
+    sc:boxKmPerDay 1013.48 ;
+    sc:demandPeriodEnd "2026-09"^^xsd:gYearMonth ;
+    sc:demandPeriodStart "2025-10"^^xsd:gYearMonth ;
+    sc:emptyTruckCap 363 ;
+    sc:freightCapacity 1 ;
+    sc:freightMode "GRP" ;
+    sc:fullContainerValue 500 ;
+    sc:fullRatio 0.001476 ;
+    sc:fullTruckCap 99 ;
+    sc:hasEndingPoint scadient:site_14 ;
+    sc:hasStartingPoint scadient:site_220 ;
+    sc:leadTimeDays 6.0 ;
+    sc:leadTimeDaysExact 5.18 ;
+    sc:loadState "full" ;
+    sc:maxDailyDemand 75.945 ;
+    sc:qDaysBetweenEmptyReturnsFTLs 927.7 ;
+    sc:qDaysBetweenReceivingsForFTLs 253.0 ;
+    sc:routeId "220_14" ;
+    sc:transportDistance 2590 .
+
+scadient:route_220_64 a sc:LogisticRoute ;
+    sc:approxTransportCostFullTruck 989 ;
+    sc:avgDailyDemand 97.86 ;
+    sc:boxKmPerDay 44954.55 ;
+    sc:demandPeriodEnd "2026-09"^^xsd:gYearMonth ;
+    sc:demandPeriodStart "2025-10"^^xsd:gYearMonth ;
+    sc:emptyTruckCap 363 ;
+    sc:freightCapacity 1 ;
+    sc:freightMode "FTL" ;
+    sc:fullContainerValue 500 ;
+    sc:fullRatio 0.065475 ;
+    sc:fullTruckCap 99 ;
+    sc:hasEndingPoint scadient:site_64 ;
+    sc:hasStartingPoint scadient:site_220 ;
+    sc:leadTimeDays 2.0 ;
+    sc:leadTimeDaysExact 1.978 ;
+    sc:loadState "full" ;
+    sc:maxDailyDemand 138.889 ;
+    sc:qDaysBetweenEmptyReturnsFTLs 8.0 ;
+    sc:qDaysBetweenReceivingsForFTLs 2.2 ;
+    sc:routeId "220_64" ;
+    sc:transportDistance 989 .
+
+scadient:route_291_11 a sc:LogisticRoute ;
+    sc:approxTransportCostFullTruck 951 ;
+    sc:avgDailyDemand 0.0 ;
+    sc:boxKmPerDay 0.0 ;
+    sc:demandPeriodEnd "2026-09"^^xsd:gYearMonth ;
+    sc:demandPeriodStart "2025-10"^^xsd:gYearMonth ;
+    sc:emptyTruckCap 363 ;
+    sc:freightCapacity 1 ;
+    sc:freightMode "GRP" ;
+    sc:fullContainerValue 500 ;
+    sc:fullRatio 0.0 ;
+    sc:fullTruckCap 99 ;
+    sc:hasEndingPoint scadient:site_11 ;
+    sc:hasStartingPoint scadient:site_291 ;
+    sc:leadTimeDays 2.0 ;
+    sc:leadTimeDaysExact 1.902 ;
+    sc:loadState "full" ;
+    sc:maxDailyDemand 0.0 ;
+    sc:qDaysBetweenEmptyReturnsFTLs 0.0 ;
+    sc:qDaysBetweenReceivingsForFTLs 0.0 ;
+    sc:routeId "291_11" ;
+    sc:transportDistance 951 .
+
+scadient:route_322_11 a sc:LogisticRoute ;
+    sc:approxTransportCostFullTruck 557 ;
+    sc:avgDailyDemand 4.083 ;
+    sc:boxKmPerDay 2228.0 ;
+    sc:demandPeriodEnd "2026-09"^^xsd:gYearMonth ;
+    sc:demandPeriodStart "2025-10"^^xsd:gYearMonth ;
+    sc:emptyTruckCap 363 ;
+    sc:freightCapacity 1 ;
+    sc:freightMode "GRP" ;
+    sc:fullContainerValue 500 ;
+    sc:fullRatio 0.003245 ;
+    sc:fullTruckCap 99 ;
+    sc:hasEndingPoint scadient:site_11 ;
+    sc:hasStartingPoint scadient:site_322 ;
+    sc:leadTimeDays 2.0 ;
+    sc:leadTimeDaysExact 1.114 ;
+    sc:loadState "full" ;
+    sc:maxDailyDemand 5.0 ;
+    sc:qDaysBetweenEmptyReturnsFTLs 90.8 ;
+    sc:qDaysBetweenReceivingsForFTLs 24.8 ;
+    sc:routeId "322_11" ;
+    sc:transportDistance 557 .
+
+scadient:route_335_33 a sc:LogisticRoute ;
+    sc:approxTransportCostFullTruck 420 ;
+    sc:avgDailyDemand 14.167 ;
+    sc:boxKmPerDay 7980.0 ;
+    sc:demandPeriodEnd "2026-09"^^xsd:gYearMonth ;
+    sc:demandPeriodStart "2025-10"^^xsd:gYearMonth ;
+    sc:emptyTruckCap 363 ;
+    sc:freightCapacity 1 ;
+    sc:freightMode "GRP" ;
+    sc:fullContainerValue 500 ;
+    sc:fullRatio 0.011623 ;
+    sc:fullTruckCap 99 ;
+    sc:hasEndingPoint scadient:site_33 ;
+    sc:hasStartingPoint scadient:site_335 ;
+    sc:leadTimeDays 1.0 ;
+    sc:leadTimeDaysExact 0.84 ;
+    sc:loadState "full" ;
+    sc:maxDailyDemand 19.0 ;
+    sc:qDaysBetweenEmptyReturnsFTLs 19.1 ;
+    sc:qDaysBetweenReceivingsForFTLs 5.2 ;
+    sc:routeId "335_33" ;
+    sc:transportDistance 420 .
+
+scadient:route_33_14 a sc:LogisticRoute ;
+    sc:approxTransportCostFullTruck 1106 ;
+    sc:avgDailyDemand 29.936 ;
+    sc:boxKmPerDay 73140.26 ;
+    sc:demandPeriodEnd "2026-09"^^xsd:gYearMonth ;
+    sc:demandPeriodStart "2025-10"^^xsd:gYearMonth ;
+    sc:emptyTruckCap 363 ;
+    sc:freightCapacity 1 ;
+    sc:freightMode "FTL" ;
+    sc:fullContainerValue 500 ;
+    sc:fullRatio 0.106527 ;
+    sc:fullTruckCap 99 ;
+    sc:hasEndingPoint scadient:site_14 ;
+    sc:hasStartingPoint scadient:site_33 ;
+    sc:leadTimeDays 2.5 ;
+    sc:leadTimeDaysExact 2.212 ;
+    sc:loadState "full" ;
+    sc:maxDailyDemand 73.32 ;
+    sc:qDaysBetweenEmptyReturnsFTLs 5.5 ;
+    sc:qDaysBetweenReceivingsForFTLs 1.5 ;
+    sc:routeId "33_14" ;
+    sc:transportDistance 1106 .
+
+scadient:route_33_37 a sc:LogisticRoute ;
+    sc:approxTransportCostFullTruck 516 ;
+    sc:avgDailyDemand 36.417 ;
+    sc:boxKmPerDay 37152.0 ;
+    sc:demandPeriodEnd "2026-09"^^xsd:gYearMonth ;
+    sc:demandPeriodStart "2025-10"^^xsd:gYearMonth ;
+    sc:emptyTruckCap 363 ;
+    sc:freightCapacity 1 ;
+    sc:freightMode "FTL" ;
+    sc:fullContainerValue 500 ;
+    sc:fullRatio 0.054111 ;
+    sc:fullTruckCap 99 ;
+    sc:hasEndingPoint scadient:site_37 ;
+    sc:hasStartingPoint scadient:site_33 ;
+    sc:leadTimeDays 1.0 ;
+    sc:leadTimeDaysExact 1.032 ;
+    sc:loadState "full" ;
+    sc:maxDailyDemand 72.0 ;
+    sc:qDaysBetweenEmptyReturnsFTLs 5.0 ;
+    sc:qDaysBetweenReceivingsForFTLs 1.4 ;
+    sc:routeId "33_37" ;
+    sc:transportDistance 516 .
+
+scadient:route_33_50 a sc:LogisticRoute ;
+    sc:approxTransportCostFullTruck 2923 ;
+    sc:avgDailyDemand 22.887 ;
+    sc:boxKmPerDay 82352.35 ;
+    sc:demandPeriodEnd "2026-09"^^xsd:gYearMonth ;
+    sc:demandPeriodStart "2025-10"^^xsd:gYearMonth ;
+    sc:emptyTruckCap 363 ;
+    sc:freightCapacity 1 ;
+    sc:freightMode "FTL" ;
+    sc:fullContainerValue 500 ;
+    sc:fullRatio 0.119944 ;
+    sc:fullTruckCap 99 ;
+    sc:hasEndingPoint scadient:site_50 ;
+    sc:hasStartingPoint scadient:site_33 ;
+    sc:leadTimeDays 6.0 ;
+    sc:leadTimeDaysExact 5.846 ;
+    sc:loadState "full" ;
+    sc:maxDailyDemand 30.9 ;
+    sc:qDaysBetweenEmptyReturnsFTLs 12.9 ;
+    sc:qDaysBetweenReceivingsForFTLs 3.5 ;
+    sc:routeId "33_50" ;
+    sc:transportDistance 2923 .
+
+scadient:route_33_64 a sc:LogisticRoute ;
+    sc:approxTransportCostFullTruck 559 ;
+    sc:avgDailyDemand 141.172 ;
+    sc:boxKmPerDay 129586.36 ;
+    sc:demandPeriodEnd "2026-09"^^xsd:gYearMonth ;
+    sc:demandPeriodStart "2025-10"^^xsd:gYearMonth ;
+    sc:emptyTruckCap 363 ;
+    sc:freightCapacity 1 ;
+    sc:freightMode "FTL" ;
+    sc:fullContainerValue 500 ;
+    sc:fullRatio 0.18874 ;
+    sc:fullTruckCap 99 ;
+    sc:hasEndingPoint scadient:site_64 ;
+    sc:hasStartingPoint scadient:site_33 ;
+    sc:leadTimeDays 1.5 ;
+    sc:leadTimeDaysExact 1.118 ;
+    sc:loadState "full" ;
+    sc:maxDailyDemand 231.818 ;
+    sc:qDaysBetweenEmptyReturnsFTLs 1.6 ;
+    sc:qDaysBetweenReceivingsForFTLs 0.4 ;
+    sc:routeId "33_64" ;
+    sc:transportDistance 559 .
+
+scadient:route_34_11 a sc:LogisticRoute ;
+    sc:approxTransportCostFullTruck 902 ;
+    sc:avgDailyDemand 7.075 ;
+    sc:boxKmPerDay 2789.26 ;
+    sc:demandPeriodEnd "2026-09"^^xsd:gYearMonth ;
+    sc:demandPeriodStart "2025-10"^^xsd:gYearMonth ;
+    sc:emptyTruckCap 363 ;
+    sc:freightCapacity 1 ;
+    sc:freightMode "FTL" ;
+    sc:fullContainerValue 500 ;
+    sc:fullRatio 0.004062 ;
+    sc:fullTruckCap 99 ;
+    sc:hasEndingPoint scadient:site_11 ;
+    sc:hasStartingPoint scadient:site_34 ;
+    sc:leadTimeDays 2.0 ;
+    sc:leadTimeDaysExact 1.804 ;
+    sc:loadState "full" ;
+    sc:maxDailyDemand 11.226 ;
+    sc:qDaysBetweenEmptyReturnsFTLs 117.4 ;
+    sc:qDaysBetweenReceivingsForFTLs 32.0 ;
+    sc:routeId "34_11" ;
+    sc:transportDistance 902 .
+
+scadient:route_34_50 a sc:LogisticRoute ;
+    sc:approxTransportCostFullTruck 1005 ;
+    sc:avgDailyDemand 2.75 ;
+    sc:boxKmPerDay 0.0 ;
+    sc:demandPeriodEnd "2026-09"^^xsd:gYearMonth ;
+    sc:demandPeriodStart "2025-10"^^xsd:gYearMonth ;
+    sc:emptyTruckCap 363 ;
+    sc:freightCapacity 1 ;
+    sc:freightMode "GRP" ;
+    sc:fullContainerValue 500 ;
+    sc:fullRatio 0.0 ;
+    sc:fullTruckCap 99 ;
+    sc:hasEndingPoint scadient:site_50 ;
+    sc:hasStartingPoint scadient:site_34 ;
+    sc:leadTimeDays 2.0 ;
+    sc:leadTimeDaysExact 2.01 ;
+    sc:loadState "full" ;
+    sc:maxDailyDemand 6.0 ;
+    sc:qDaysBetweenEmptyReturnsFTLs 0.0 ;
+    sc:qDaysBetweenReceivingsForFTLs 0.0 ;
+    sc:routeId "34_50" ;
+    sc:transportDistance 1005 .
+
+scadient:route_35_11 a sc:LogisticRoute ;
+    sc:approxTransportCostFullTruck 482 ;
+    sc:avgDailyDemand 104.0 ;
+    sc:boxKmPerDay 50128.0 ;
+    sc:demandPeriodEnd "2026-09"^^xsd:gYearMonth ;
+    sc:demandPeriodStart "2025-10"^^xsd:gYearMonth ;
+    sc:emptyTruckCap 363 ;
+    sc:freightCapacity 1 ;
+    sc:freightMode "GRP" ;
+    sc:fullContainerValue 500 ;
+    sc:fullRatio 0.07301 ;
+    sc:fullTruckCap 99 ;
+    sc:hasEndingPoint scadient:site_11 ;
+    sc:hasStartingPoint scadient:site_35 ;
+    sc:leadTimeDays 1.0 ;
+    sc:leadTimeDaysExact 0.964 ;
+    sc:loadState "full" ;
+    sc:maxDailyDemand 104.0 ;
+    sc:qDaysBetweenEmptyReturnsFTLs 3.5 ;
+    sc:qDaysBetweenReceivingsForFTLs 1.0 ;
+    sc:routeId "35_11" ;
+    sc:transportDistance 482 .
+
+scadient:route_35_33 a sc:LogisticRoute ;
+    sc:approxTransportCostFullTruck 2783 ;
+    sc:avgDailyDemand 84.5 ;
+    sc:boxKmPerDay 180895.0 ;
+    sc:demandPeriodEnd "2026-09"^^xsd:gYearMonth ;
+    sc:demandPeriodStart "2025-10"^^xsd:gYearMonth ;
+    sc:emptyTruckCap 363 ;
+    sc:freightCapacity 1 ;
+    sc:freightMode "GRP" ;
+    sc:fullContainerValue 500 ;
+    sc:fullRatio 0.263469 ;
+    sc:fullTruckCap 99 ;
+    sc:hasEndingPoint scadient:site_33 ;
+    sc:hasStartingPoint scadient:site_35 ;
+    sc:leadTimeDays 6.0 ;
+    sc:leadTimeDaysExact 5.566 ;
+    sc:loadState "full" ;
+    sc:maxDailyDemand 111.0 ;
+    sc:qDaysBetweenEmptyReturnsFTLs 5.6 ;
+    sc:qDaysBetweenReceivingsForFTLs 1.5 ;
+    sc:routeId "35_33" ;
+    sc:transportDistance 2783 .
+
+scadient:route_37_50 a sc:LogisticRoute ;
+    sc:approxTransportCostFullTruck 993 ;
+    sc:avgDailyDemand 2.417 ;
+    sc:boxKmPerDay 1986.0 ;
+    sc:demandPeriodEnd "2026-09"^^xsd:gYearMonth ;
+    sc:demandPeriodStart "2025-10"^^xsd:gYearMonth ;
+    sc:emptyTruckCap 363 ;
+    sc:freightCapacity 1 ;
+    sc:freightMode "GRP" ;
+    sc:fullContainerValue 500 ;
+    sc:fullRatio 0.002893 ;
+    sc:fullTruckCap 99 ;
+    sc:hasEndingPoint scadient:site_50 ;
+    sc:hasStartingPoint scadient:site_37 ;
+    sc:leadTimeDays 2.0 ;
+    sc:leadTimeDaysExact 1.986 ;
+    sc:loadState "full" ;
+    sc:maxDailyDemand 3.0 ;
+    sc:qDaysBetweenEmptyReturnsFTLs 181.5 ;
+    sc:qDaysBetweenReceivingsForFTLs 49.5 ;
+    sc:routeId "37_50" ;
+    sc:transportDistance 993 .
+
+scadient:route_707_33 a sc:LogisticRoute ;
+    sc:approxTransportCostFullTruck 1201 ;
+    sc:avgDailyDemand 0.237 ;
+    sc:boxKmPerDay 313.3 ;
+    sc:demandPeriodEnd "2026-09"^^xsd:gYearMonth ;
+    sc:demandPeriodStart "2025-10"^^xsd:gYearMonth ;
+    sc:emptyTruckCap 363 ;
+    sc:freightCapacity 1 ;
+    sc:freightMode "FTL" ;
+    sc:fullContainerValue 500 ;
+    sc:fullRatio 0.000456 ;
+    sc:fullTruckCap 99 ;
+    sc:hasEndingPoint scadient:site_33 ;
+    sc:hasStartingPoint scadient:site_707 ;
+    sc:leadTimeDays 2.5 ;
+    sc:leadTimeDaysExact 2.402 ;
+    sc:loadState "full" ;
+    sc:maxDailyDemand 0.273 ;
+    sc:qDaysBetweenEmptyReturnsFTLs 1391.5 ;
+    sc:qDaysBetweenReceivingsForFTLs 379.5 ;
+    sc:routeId "707_33" ;
+    sc:transportDistance 1201 .
+
+scadient:route_730_50 a sc:LogisticRoute ;
+    sc:approxTransportCostFullTruck 633 ;
+    sc:avgDailyDemand 0.207 ;
+    sc:boxKmPerDay 0.0 ;
+    sc:demandPeriodEnd "2026-09"^^xsd:gYearMonth ;
+    sc:demandPeriodStart "2025-10"^^xsd:gYearMonth ;
+    sc:emptyTruckCap 363 ;
+    sc:freightCapacity 1 ;
+    sc:freightMode "FTL" ;
+    sc:fullContainerValue 500 ;
+    sc:fullRatio 0.0 ;
+    sc:fullTruckCap 99 ;
+    sc:hasEndingPoint scadient:site_50 ;
+    sc:hasStartingPoint scadient:site_730 ;
+    sc:leadTimeDays 2.0 ;
+    sc:leadTimeDaysExact 1.266 ;
+    sc:loadState "full" ;
+    sc:maxDailyDemand 0.5 ;
+    sc:qDaysBetweenEmptyReturnsFTLs 0.0 ;
+    sc:qDaysBetweenReceivingsForFTLs 0.0 ;
+    sc:routeId "730_50" ;
+    sc:transportDistance 633 .
+
+scadient:route_959_11 a sc:LogisticRoute ;
+    sc:approxTransportCostFullTruck 1287 ;
+    sc:avgDailyDemand 1.225 ;
+    sc:boxKmPerDay 2316.6 ;
+    sc:demandPeriodEnd "2026-09"^^xsd:gYearMonth ;
+    sc:demandPeriodStart "2025-10"^^xsd:gYearMonth ;
+    sc:emptyTruckCap 363 ;
+    sc:freightCapacity 1 ;
+    sc:freightMode "FTL" ;
+    sc:fullContainerValue 500 ;
+    sc:fullRatio 0.003374 ;
+    sc:fullTruckCap 99 ;
+    sc:hasEndingPoint scadient:site_11 ;
+    sc:hasStartingPoint scadient:site_959 ;
+    sc:leadTimeDays 3.0 ;
+    sc:leadTimeDaysExact 2.574 ;
+    sc:loadState "full" ;
+    sc:maxDailyDemand 2.0 ;
+    sc:qDaysBetweenEmptyReturnsFTLs 201.7 ;
+    sc:qDaysBetweenReceivingsForFTLs 55.0 ;
+    sc:routeId "959_11" ;
+    sc:transportDistance 1287 .
+
+scadient:route_972_37 a sc:LogisticRoute ;
+    sc:approxTransportCostFullTruck 775 ;
+    sc:avgDailyDemand 1.5 ;
+    sc:boxKmPerDay 1550.0 ;
+    sc:demandPeriodEnd "2026-09"^^xsd:gYearMonth ;
+    sc:demandPeriodStart "2025-10"^^xsd:gYearMonth ;
+    sc:emptyTruckCap 363 ;
+    sc:freightCapacity 1 ;
+    sc:freightMode "FTL" ;
+    sc:fullContainerValue 500 ;
+    sc:fullRatio 0.002258 ;
+    sc:fullTruckCap 99 ;
+    sc:hasEndingPoint scadient:site_37 ;
+    sc:hasStartingPoint scadient:site_972 ;
+    sc:leadTimeDays 2.0 ;
+    sc:leadTimeDaysExact 1.55 ;
+    sc:loadState "full" ;
+    sc:maxDailyDemand 2.0 ;
+    sc:qDaysBetweenEmptyReturnsFTLs 181.5 ;
+    sc:qDaysBetweenReceivingsForFTLs 49.5 ;
+    sc:routeId "972_37" ;
+    sc:transportDistance 775 .
+
+scadient:route_972_50 a sc:LogisticRoute ;
+    sc:approxTransportCostFullTruck 1969 ;
+    sc:avgDailyDemand 1.776 ;
+    sc:boxKmPerDay 1969.0 ;
+    sc:demandPeriodEnd "2026-09"^^xsd:gYearMonth ;
+    sc:demandPeriodStart "2025-10"^^xsd:gYearMonth ;
+    sc:emptyTruckCap 363 ;
+    sc:freightCapacity 2 ;
+    sc:freightMode "FTL" ;
+    sc:fullContainerValue 500 ;
+    sc:fullRatio 0.002868 ;
+    sc:fullTruckCap 99 ;
+    sc:hasEndingPoint scadient:site_50 ;
+    sc:hasStartingPoint scadient:site_972 ;
+    sc:leadTimeDays 4.0 ;
+    sc:leadTimeDaysExact 3.938 ;
+    sc:loadState "full" ;
+    sc:maxDailyDemand 2.5 ;
+    sc:qDaysBetweenEmptyReturnsFTLs 363.0 ;
+    sc:qDaysBetweenReceivingsForFTLs 99.0 ;
+    sc:routeId "972_50" ;
+    sc:transportDistance 1969 .
+
+scadient:route_973_14 a sc:LogisticRoute ;
+    sc:approxTransportCostFullTruck 420 ;
+    sc:avgDailyDemand 14.167 ;
+    sc:boxKmPerDay 7980.0 ;
+    sc:demandPeriodEnd "2026-09"^^xsd:gYearMonth ;
+    sc:demandPeriodStart "2025-10"^^xsd:gYearMonth ;
+    sc:emptyTruckCap 363 ;
+    sc:freightCapacity 1 ;
+    sc:freightMode "GRP" ;
+    sc:fullContainerValue 500 ;
+    sc:fullRatio 0.011623 ;
+    sc:fullTruckCap 99 ;
+    sc:hasEndingPoint scadient:site_14 ;
+    sc:hasStartingPoint scadient:site_973 ;
+    sc:leadTimeDays 1.0 ;
+    sc:leadTimeDaysExact 0.84 ;
+    sc:loadState "full" ;
+    sc:maxDailyDemand 19.0 ;
+    sc:qDaysBetweenEmptyReturnsFTLs 19.1 ;
+    sc:qDaysBetweenReceivingsForFTLs 5.2 ;
+    sc:routeId "973_14" ;
+    sc:transportDistance 420 .
+
+scadient:route_973_64 a sc:LogisticRoute ;
+    sc:approxTransportCostFullTruck 420 ;
+    sc:avgDailyDemand 14.167 ;
+    sc:boxKmPerDay 7980.0 ;
+    sc:demandPeriodEnd "2026-09"^^xsd:gYearMonth ;
+    sc:demandPeriodStart "2025-10"^^xsd:gYearMonth ;
+    sc:emptyTruckCap 363 ;
+    sc:freightCapacity 1 ;
+    sc:freightMode "GRP" ;
+    sc:fullContainerValue 500 ;
+    sc:fullRatio 0.011623 ;
+    sc:fullTruckCap 99 ;
+    sc:hasEndingPoint scadient:site_64 ;
+    sc:hasStartingPoint scadient:site_973 ;
+    sc:leadTimeDays 1.0 ;
+    sc:leadTimeDaysExact 0.84 ;
+    sc:loadState "full" ;
+    sc:maxDailyDemand 19.0 ;
+    sc:qDaysBetweenEmptyReturnsFTLs 19.1 ;
+    sc:qDaysBetweenReceivingsForFTLs 5.2 ;
+    sc:routeId "973_64" ;
+    sc:transportDistance 420 .
+
+scadient:route_974_14 a sc:LogisticRoute ;
+    sc:approxTransportCostFullTruck 420 ;
+    sc:avgDailyDemand 14.167 ;
+    sc:boxKmPerDay 7980.0 ;
+    sc:demandPeriodEnd "2026-09"^^xsd:gYearMonth ;
+    sc:demandPeriodStart "2025-10"^^xsd:gYearMonth ;
+    sc:emptyTruckCap 363 ;
+    sc:freightCapacity 1 ;
+    sc:freightMode "GRP" ;
+    sc:fullContainerValue 500 ;
+    sc:fullRatio 0.011623 ;
+    sc:fullTruckCap 99 ;
+    sc:hasEndingPoint scadient:site_14 ;
+    sc:hasStartingPoint scadient:site_974 ;
+    sc:leadTimeDays 1.0 ;
+    sc:leadTimeDaysExact 0.84 ;
+    sc:loadState "full" ;
+    sc:maxDailyDemand 19.0 ;
+    sc:qDaysBetweenEmptyReturnsFTLs 19.1 ;
+    sc:qDaysBetweenReceivingsForFTLs 5.2 ;
+    sc:routeId "974_14" ;
+    sc:transportDistance 420 .
+
+scadient:route_974_64 a sc:LogisticRoute ;
+    sc:approxTransportCostFullTruck 420 ;
+    sc:avgDailyDemand 14.167 ;
+    sc:boxKmPerDay 7980.0 ;
+    sc:demandPeriodEnd "2026-09"^^xsd:gYearMonth ;
+    sc:demandPeriodStart "2025-10"^^xsd:gYearMonth ;
+    sc:emptyTruckCap 363 ;
+    sc:freightCapacity 1 ;
+    sc:freightMode "GRP" ;
+    sc:fullContainerValue 500 ;
+    sc:fullRatio 0.011623 ;
+    sc:fullTruckCap 99 ;
+    sc:hasEndingPoint scadient:site_64 ;
+    sc:hasStartingPoint scadient:site_974 ;
+    sc:leadTimeDays 1.0 ;
+    sc:leadTimeDaysExact 0.84 ;
+    sc:loadState "full" ;
+    sc:maxDailyDemand 19.0 ;
+    sc:qDaysBetweenEmptyReturnsFTLs 19.1 ;
+    sc:qDaysBetweenReceivingsForFTLs 5.2 ;
+    sc:routeId "974_64" ;
+    sc:transportDistance 420 .
+
+scadient:pconf_1 a sc:ProcessConfiguration ;
+    sc:hasNextStep scadient:pconf_3 ;
+    sc:hasOutput scadient:product_metal_stampings ;
+    sc:name "PC1" ;
+    sc:requiresProcess scadient:process_metal_stampings_making .
+
+scadient:pconf_2 a sc:ProcessConfiguration ;
+    sc:hasNextStep scadient:pconf_3 ;
+    sc:hasOutput scadient:product_metal_mechanisms ;
+    sc:name "PC2" ;
+    sc:requiresProcess scadient:process_metal_mechanisms_making .
+
+scadient:pconf_5 a sc:ProcessConfiguration ;
+    sc:hasNextStep scadient:pconf_4 ;
+    sc:hasOutput scadient:product_trim ;
+    sc:name "PC5" ;
+    sc:requiresProcess scadient:process_trim_making .
+
+scadient:pconf_6 a sc:ProcessConfiguration ;
+    sc:hasNextStep scadient:pconf_4 ;
+    sc:hasOutput scadient:product_foam ;
+    sc:name "PC6" ;
+    sc:requiresProcess scadient:process_foam_making .
+
+scadient:process_foam_making a sc:Process ;
+    sc:isPerformedAt scadient:site_973 ;
+    sc:name "foam making" .
+
+scadient:process_trim_making a sc:Process ;
+    sc:isPerformedAt scadient:site_974 ;
+    sc:name "trim making" .
+
+scadient:product_foam a sc:Product ;
+    sc:name "foam" .
+
+scadient:product_trim a sc:Product ;
+    sc:name "trim" .
+
+scadient:site_12 a sc:Site ;
+    sc:country "HU" ;
+    sc:entity "internal" ;
+    sc:latitude 47.3290827 ;
+    sc:longitude 17.3713022 ;
+    sc:nodeId 12 ;
+    sc:performs scadient:process_metal_mechanisms_making ;
+    sc:producesProduct scadient:product_metal_mechanisms ;
+    sc:productionRate "fortnightly batches" ;
+    sc:siteType "metal" ;
+    sc:suppliesTo scadient:site_37 ;
+    sc:tier 2 .
+
+scadient:site_291 a sc:Site ;
+    sc:country "DE" ;
+    sc:entity "internal" ;
+    sc:latitude 50.9935863 ;
+    sc:longitude 8.107365 ;
+    sc:nodeId 291 ;
+    sc:performs scadient:process_metal_mechanisms_making ;
+    sc:producesProduct scadient:product_metal_mechanisms ;
+    sc:productionRate "fortnightly batches" ;
+    sc:siteType "metal tier3" ;
+    sc:suppliesTo scadient:site_11 ;
+    sc:tier 3 .
+
+scadient:site_322 a sc:Site,
+        sc:Supplier ;
+    sc:country "DE" ;
+    sc:entity "external" ;
+    sc:latitude 50.8162378 ;
+    sc:longitude 12.3867217 ;
+    sc:nodeId 322 ;
+    sc:performs scadient:process_metal_stampings_making ;
+    sc:producesProduct scadient:product_metal_stampings ;
+    sc:productionRate "fortnightly batches" ;
+    sc:siteType "3p" ;
+    sc:suppliesTo scadient:site_11 .
+
+scadient:site_335 a sc:Site,
+        sc:Supplier ;
+    sc:country "PT" ;
+    sc:entity "external" ;
+    sc:latitude 41.2373457 ;
+    sc:longitude -8.629998 ;
+    sc:nodeId 335 ;
+    sc:performs scadient:process_metal_stampings_making ;
+    sc:producesProduct scadient:product_metal_stampings ;
+    sc:productionRate "fortnightly batches" ;
+    sc:siteType "3p" ;
+    sc:suppliesTo scadient:site_33 .
+
+scadient:site_707 a sc:Site,
+        sc:Supplier ;
+    sc:country "DE" ;
+    sc:entity "external" ;
+    sc:latitude 50.606603 ;
+    sc:longitude 8.0662451 ;
+    sc:nodeId 707 ;
+    sc:performs scadient:process_metal_stampings_making ;
+    sc:producesProduct scadient:product_metal_stampings ;
+    sc:productionRate "fortnightly batches" ;
+    sc:siteType "3p" ;
+    sc:suppliesTo scadient:site_33 .
+
+scadient:site_730 a sc:Site,
+        sc:Supplier ;
+    sc:country "PL" ;
+    sc:entity "external" ;
+    sc:latitude 51.1638949 ;
+    sc:longitude 16.5942505 ;
+    sc:nodeId 730 ;
+    sc:performs scadient:process_metal_stampings_making ;
+    sc:producesProduct scadient:product_metal_stampings ;
+    sc:productionRate "fortnightly batches" ;
+    sc:siteType "3p" ;
+    sc:suppliesTo scadient:site_50 .
+
+scadient:site_959 a sc:Site,
+        sc:Supplier ;
+    sc:country "CZ" ;
+    sc:entity "external" ;
+    sc:latitude 49.3510522 ;
+    sc:longitude 14.7047195 ;
+    sc:nodeId 959 ;
+    sc:performs scadient:process_metal_stampings_making ;
+    sc:producesProduct scadient:product_metal_stampings ;
+    sc:productionRate "fortnightly batches" ;
+    sc:siteType "3p" ;
+    sc:suppliesTo scadient:site_11 .
+
+scadient:pconf_3 a sc:ProcessConfiguration ;
+    sc:hasNextStep scadient:pconf_4 ;
+    sc:hasOutput scadient:product_metal_structures ;
+    sc:hasPreviousStep scadient:pconf_1,
+        scadient:pconf_2 ;
+    sc:name "PC3" ;
+    sc:requiresProcess scadient:process_metal_structures_making .
+
+scadient:pconf_4 a sc:ProcessConfiguration ;
+    sc:hasOutput scadient:product_full_seats ;
+    sc:hasPreviousStep scadient:pconf_3,
+        scadient:pconf_5,
+        scadient:pconf_6 ;
+    sc:name "PC4" ;
+    sc:requiresProcess scadient:process_full_seats_making .
+
+scadient:process_full_seats_making a sc:Process ;
+    sc:isPerformedAt scadient:site_14,
+        scadient:site_64 ;
+    sc:name "full seats making" .
+
+scadient:product_full_seats a sc:Product ;
+    sc:name "full seats" .
+
+scadient:site_16 a sc:Site ;
+    sc:country "DE" ;
+    sc:entity "internal" ;
+    sc:latitude 49.6290332 ;
+    sc:longitude 7.8206451 ;
+    sc:nodeId 16 ;
+    sc:performs scadient:process_metal_mechanisms_making ;
+    sc:producesProduct scadient:product_metal_mechanisms ;
+    sc:productionRate "fortnightly batches" ;
+    sc:siteType "metal tier 3" ;
+    sc:suppliesTo scadient:site_11,
+        scadient:site_50 ;
+    sc:tier 3 .
+
+scadient:site_220 a sc:Site,
+        sc:Supplier ;
+    sc:country "CZ" ;
+    sc:entity "external" ;
+    sc:latitude 49.598913 ;
+    sc:longitude 18.1452134 ;
+    sc:nodeId 220 ;
+    sc:performs scadient:process_metal_structures_making ;
+    sc:producesProduct scadient:product_metal_structures ;
+    sc:productionRate "weekly batches" ;
+    sc:siteType "3p" ;
+    sc:suppliesTo scadient:site_14,
+        scadient:site_64 .
+
+scadient:site_34 a sc:Site ;
+    sc:country "DE" ;
+    sc:entity "internal" ;
+    sc:latitude 50.91 ;
+    sc:longitude 8.1 ;
+    sc:nodeId 34 ;
+    sc:performs scadient:process_metal_mechanisms_making ;
+    sc:producesProduct scadient:product_metal_mechanisms ;
+    sc:productionRate "fortnightly batches" ;
+    sc:siteType "metal tier3" ;
+    sc:suppliesTo scadient:site_11,
+        scadient:site_50 ;
+    sc:tier 3 .
+
+scadient:site_35 a sc:Site ;
+    sc:country "DE" ;
+    sc:entity "internal" ;
+    sc:latitude 51.1721629 ;
+    sc:longitude 7.0845893 ;
+    sc:nodeId 35 ;
+    sc:performs scadient:process_metal_mechanisms_making ;
+    sc:producesProduct scadient:product_metal_mechanisms ;
+    sc:productionRate "fortnightly batches" ;
+    sc:siteType "metal tier3" ;
+    sc:suppliesTo scadient:site_11,
+        scadient:site_33 ;
+    sc:tier 3 .
+
+scadient:site_972 a sc:Site,
+        sc:Supplier ;
+    sc:country "RO" ;
+    sc:entity "external" ;
+    sc:latitude 44.4361414 ;
+    sc:longitude 26.1027202 ;
+    sc:nodeId 972 ;
+    sc:performs scadient:process_metal_stampings_making ;
+    sc:producesProduct scadient:product_metal_stampings ;
+    sc:productionRate "fortnightly batches" ;
+    sc:siteType "3p" ;
+    sc:suppliesTo scadient:site_37,
+        scadient:site_50 .
+
+scadient:site_973 a sc:Site ;
+    sc:country "HU" ;
+    sc:entity "internal" ;
+    sc:latitude 47.9073883 ;
+    sc:longitude 20.6917206 ;
+    sc:nodeId 973 ;
+    sc:performs scadient:process_foam_making ;
+    sc:producesProduct scadient:product_foam ;
+    sc:productionRate "weekly batches" ;
+    sc:siteType "foam" ;
+    sc:suppliesTo scadient:site_14,
+        scadient:site_64 ;
+    sc:tier 2 .
+
+scadient:site_974 a sc:Site ;
+    sc:country "HU" ;
+    sc:entity "internal" ;
+    sc:latitude 48.9073883 ;
+    sc:longitude 21.6917206 ;
+    sc:nodeId 974 ;
+    sc:performs scadient:process_trim_making ;
+    sc:producesProduct scadient:product_trim ;
+    sc:productionRate "weekly batches" ;
+    sc:siteType "trim" ;
+    sc:suppliesTo scadient:site_14,
+        scadient:site_64 ;
+    sc:tier 2 .
+
+scadient:process_metal_mechanisms_making a sc:Process ;
+    sc:isPerformedAt scadient:site_12,
+        scadient:site_16,
+        scadient:site_291,
+        scadient:site_34,
+        scadient:site_35 ;
+    sc:name "metal mechanisms making" .
+
+scadient:process_metal_structures_making a sc:Process ;
+    sc:isPerformedAt scadient:site_11,
+        scadient:site_220,
+        scadient:site_33,
+        scadient:site_37,
+        scadient:site_50 ;
+    sc:name "metal structures making" .
+
+scadient:product_metal_mechanisms a sc:Product ;
+    sc:name "metal mechanisms" .
+
+scadient:product_metal_structures a sc:Product ;
+    sc:name "metal structures" .
+
+scadient:process_metal_stampings_making a sc:Process ;
+    sc:isPerformedAt scadient:site_322,
+        scadient:site_335,
+        scadient:site_707,
+        scadient:site_730,
+        scadient:site_959,
+        scadient:site_972 ;
+    sc:name "metal stampings making" .
+
+scadient:product_metal_stampings a sc:Product ;
+    sc:name "metal stampings" .
+
+scadient:site_37 a sc:Site ;
+    sc:country "ES" ;
+    sc:entity "internal" ;
+    sc:latitude 41.7711121 ;
+    sc:longitude -1.1188807 ;
+    sc:nodeId 37 ;
+    sc:performs scadient:process_metal_structures_making ;
+    sc:producesProduct scadient:product_metal_structures ;
+    sc:productionRate "weekly batches" ;
+    sc:siteType "metal" ;
+    sc:suppliesTo scadient:site_50 ;
+    sc:tier 2 .
+
+scadient:site_14 a sc:Site ;
+    sc:country "HU" ;
+    sc:entity "internal" ;
+    sc:latitude 46.9073883 ;
+    sc:longitude 19.6917206 ;
+    sc:nodeId 14 ;
+    sc:performs scadient:process_full_seats_making ;
+    sc:producesProduct scadient:product_full_seats ;
+    sc:productionRate "just-in-time" ;
+    sc:siteType "JIT" ;
+    sc:tier 1 .
+
+scadient:site_64 a sc:Site ;
+    sc:country "DE" ;
+    sc:entity "internal" ;
+    sc:latitude 48.8574209 ;
+    sc:longitude 8.2088088 ;
+    sc:nodeId 64 ;
+    sc:performs scadient:process_full_seats_making ;
+    sc:producesProduct scadient:product_full_seats ;
+    sc:productionRate "just-in-time" ;
+    sc:siteType "JIT" ;
+    sc:tier 1 .
+
+scadient:site_33 a sc:Site ;
+    sc:country "HU" ;
+    sc:entity "internal" ;
+    sc:latitude 47.3720267 ;
+    sc:longitude 18.2090388 ;
+    sc:nodeId 33 ;
+    sc:performs scadient:process_metal_structures_making ;
+    sc:producesProduct scadient:product_metal_structures ;
+    sc:productionRate "weekly batches" ;
+    sc:siteType "metal" ;
+    sc:suppliesTo scadient:site_14,
+        scadient:site_37,
+        scadient:site_50,
+        scadient:site_64 ;
+    sc:tier 2 .
+
+scadient:site_11 a sc:Site ;
+    sc:country "PL" ;
+    sc:entity "internal" ;
+    sc:latitude 50.3128508 ;
+    sc:longitude 19.017786 ;
+    sc:nodeId 11 ;
+    sc:performs scadient:process_metal_structures_making ;
+    sc:producesProduct scadient:product_metal_structures ;
+    sc:productionRate "weekly batches" ;
+    sc:siteType "metal" ;
+    sc:suppliesTo scadient:site_33,
+        scadient:site_50 ;
+    sc:tier 2 .
+
+scadient:site_50 a sc:Site ;
+    sc:country "RO" ;
+    sc:entity "internal" ;
+    sc:latitude 45.7917331 ;
+    sc:longitude 20.7183733 ;
+    sc:nodeId 50 ;
+    sc:performs scadient:process_metal_structures_making ;
+    sc:producesProduct scadient:product_metal_structures ;
+    sc:productionRate "weekly batches" ;
+    sc:siteType "metal" ;
+    sc:tier 2 .
+

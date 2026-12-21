@@ -1,0 +1,35 @@
+# Everything external or adjustable is set here, and only here.
+
+# Environment variables of the containers
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: adient-config
+  namespace: adient-matchmaking
+data:
+  GRAPHDB_URL: "http://adient-kg-graphdb:7202"   # the KG; change it to use another GraphDB
+  GRAPHDB_REPOSITORY: "adient"
+  WEIGHT_TRANSPORT_COST: "0.4"                   # weights of the matchmaking objective
+  WEIGHT_LEAD_TIME: "0.4"
+  WEIGHT_LOAD: "0.2"
+---
+# The MinIO (S3) storage where the workflow steps save their files.
+# Same MinIO, bucket and secret as the Aegean workflow. The secret my-minio-cred must
+# also exist in this namespace (see README, step 2). Each file's path is set in the workflow.
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: adient-artifacts
+  namespace: adient-matchmaking
+data:
+  minio: |
+    s3:
+      endpoint: minio.argo.svc.cluster.local:9000
+      bucket: my-bucket
+      insecure: true
+      accessKeySecret:
+        name: my-minio-cred
+        key: accesskey
+      secretKeySecret:
+        name: my-minio-cred
+        key: secretkey

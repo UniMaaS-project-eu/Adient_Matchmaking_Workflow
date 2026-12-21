@@ -1,0 +1,30 @@
+# The account the workflow steps run with. Argo needs it to report each step's result.
+apiVersion: v1
+kind: ServiceAccount
+metadata:
+  name: adient-matchmaking-workflow
+  namespace: adient-matchmaking
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: Role
+metadata:
+  name: adient-matchmaking-workflow
+  namespace: adient-matchmaking
+rules:
+  - apiGroups: ["argoproj.io"]
+    resources: ["workflowtaskresults"]
+    verbs: ["create", "patch"]
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: RoleBinding
+metadata:
+  name: adient-matchmaking-workflow
+  namespace: adient-matchmaking
+roleRef:
+  apiGroup: rbac.authorization.k8s.io
+  kind: Role
+  name: adient-matchmaking-workflow
+subjects:
+  - kind: ServiceAccount
+    name: adient-matchmaking-workflow
+    namespace: adient-matchmaking

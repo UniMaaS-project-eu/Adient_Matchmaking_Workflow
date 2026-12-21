@@ -1,0 +1,125 @@
+# The matchmaking workflow: one run per order.
+#
+#   requirement_model -> Query-Generation -> subgraph -> Formal-Models-Engine -> model
+#                     -> Planning-Scheduling-Manager -> solution
+#
+# Every step saves its result in MinIO:  my-bucket/adient/<workflow name>/<file>.json
+apiVersion: argoproj.io/v1alpha1
+kind: WorkflowTemplate
+metadata:
+  name: adient-matchmaking-workflow
+  namespace: adient-matchmaking
+spec:
+  entrypoint: adient
+  serviceAccountName: adient-matchmaking-workflow
+  artifactRepositoryRef:         # the MinIO settings, see config.yaml
+    configMap: adient-artifacts
+    key: minio
+  arguments:
+    parameters:
+      - name: requirement_model  # the RM from the chatbot (JSON text)
+
+  templates:
+    # ---------------------------------------------------------------- the pipeline
+    - name: adient
+      inputs:
+        parameters:
+          - name: requirement_model
+      outputs:
+        artifacts:
+          - name: solution
+            from: "{{tasks.Planning-Scheduling-Manager.outputs.artifacts.solution}}"
+      dag:
+        tasks:
+          - name: Query-Generation
+            template: query-generation
+            arguments:
+              parameters:
+                - name: requirement_model
+                  value: "{{inputs.parameters.requirement_model}}"
+
+          - name: Formal-Models-Engine
+            dependencies: [Query-Generation]
+            template: formal-model
+            arguments:
+              artifacts:
+                - name: subgraph
+                  from: "{{tasks.Query-Generation.outputs.artifacts.subgraph}}"
+
+          - name: Planning-Scheduling-Manager
+            dependencies: [Formal-Models-Engine]
+            template: planning-scheduling
+            arguments:
+              artifacts:
+                - name: model
+                  from: "{{tasks.Formal-Models-Engine.outputs.artifacts.model}}"
+
+    # ---------------------------------------------------------------- step 1
+    - name: query-generation
+      inputs:
+        parameters:
+          - name: requirement_model
+        artifacts:
+          - name: rm             # writes the RM text to a file
+            path: /data/rm.json
+            raw:
+              data: "{{inputs.parameters.requirement_model}}"
+      outputs:
+        artifacts:
+          - name: subgraph
+            path: /data/subgraph.json
+            archive:
+              none: {}
+            s3:
+              key: adient/{{workflow.name}}/subgraph.json
+      container:
+        image: unimaas/adient-query-generation:1.0.0
+        imagePullPolicy: IfNotPresent
+        command: [python, extract_subgraph.py]
+        envFrom:
+          - configMapRef:
+              name: adient-config
+          - secretRef:           # GRAPHDB_USER / GRAPHDB_PASSWORD, only if the KG needs a login
+              name: adient-graphdb-cred
+              optional: true
+
+    # ---------------------------------------------------------------- step 2
+    - name: formal-model
+      inputs:
+        artifacts:
+          - name: subgraph
+            path: /data/subgraph.json
+      outputs:
+        artifacts:
+          - name: model
+            path: /data/model.json
+            archive:
+              none: {}
+            s3:
+              key: adient/{{workflow.name}}/model.json
+      container:
+        image: unimaas/adient-formal-model:1.0.0
+        imagePullPolicy: IfNotPresent
+        command: [python, build_model.py]
+        envFrom:
+          - configMapRef:
+              name: adient-config
+
+    # ---------------------------------------------------------------- step 3
+    - name: planning-scheduling
+      inputs:
+        artifacts:
+          - name: model
+            path: /data/model.json
+      outputs:
+        artifacts:
+          - name: solution
+            path: /data/solution.json
+            archive:
+              none: {}
+            s3:
+              key: adient/{{workflow.name}}/solution.json
+      container:
+        image: unimaas/adient-planning-scheduling:1.0.0
+        imagePullPolicy: IfNotPresent
+        command: [python, solve.py]

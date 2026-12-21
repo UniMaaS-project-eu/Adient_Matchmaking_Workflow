@@ -1,0 +1,17 @@
+{
+  "orderId": "ORD-001",
+  "domain": "automotive_seat_manufacturing",
+  "goal": "OrderPlan",
+  "mode": "automatic",
+  "trigger": {"condition": "OrderSubmitted"},
+  "orderProperties": {"product": "Final Seat"},
+  "intent": {
+    "constraints": {
+      "site": [
+        {"id": null, "country": null, "entity": "internal", "productionRate": null,
+         "siteType": null, "tier": null, "performs": "process_metal_mechanisms_making"}
+      ],
+      "logisticRoute": {"routeId": null, "freightMode": null, "leadTimeDays": 3.0}
+    }
+  }
+}

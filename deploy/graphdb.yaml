@@ -1,0 +1,63 @@
+# The KG: a GraphDB service that is always up.
+# SPARQL endpoint inside the cluster:
+#   http://adient-kg-graphdb.adient-matchmaking.svc.cluster.local:7202/repositories/adient
+apiVersion: v1
+kind: Service
+metadata:
+  name: adient-kg-graphdb
+  namespace: adient-matchmaking
+spec:
+  selector:
+    app: adient-kg-graphdb
+  ports:
+    - port: 7202
+      targetPort: 7202
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: adient-kg-graphdb
+  namespace: adient-matchmaking
+spec:
+  replicas: 1
+  strategy:
+    type: Recreate               # only one GraphDB may use the storage at a time
+  selector:
+    matchLabels:
+      app: adient-kg-graphdb
+  template:
+    metadata:
+      labels:
+        app: adient-kg-graphdb
+    spec:
+      containers:
+        - name: graphdb
+          image: unimaas/adient-kg-graphdb:1.0.0
+          imagePullPolicy: IfNotPresent
+          env:
+            - name: GRAPHDB_REPOSITORY
+              valueFrom:
+                configMapKeyRef:
+                  name: adient-config
+                  key: GRAPHDB_REPOSITORY
+            - name: GDB_JAVA_OPTS          # GraphDB listens on 7200 by default; use 7202
+              value: -Dgraphdb.connector.port=7202
+          ports:
+            - containerPort: 7202
+          resources:
+            requests:
+              memory: 2Gi
+          readinessProbe:        # ready once the KG is loaded
+            exec:
+              command:
+                - sh
+                - -c
+                - curl -sf "http://localhost:7202/repositories/$GRAPHDB_REPOSITORY/size" | grep -qv '^0$'
+            periodSeconds: 5
+            timeoutSeconds: 5
+          volumeMounts:
+            - name: graphdb-home
+              mountPath: /opt/graphdb/home
+      volumes:
+        - name: graphdb-home
+          emptyDir: {}   # temporary disk; the KG is reloaded from the image at every start
